@@ -1,7 +1,7 @@
+use crate::Source;
 use crate::common;
 use crate::coords::{Altitude, Latitude, Longitude};
 use crate::datetime::Time;
-use crate::Source;
 use core::time::Duration;
 
 /// geographic coordinates including altitude, gps solution quality, dgps usage information

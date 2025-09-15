@@ -1,6 +1,6 @@
+use crate::Source;
 use crate::common;
 use crate::modes::Mode;
-use crate::Source;
 const MAX_PRNS_PER_MESSAGE: usize = 12;
 
 /// gps dop and active satellites

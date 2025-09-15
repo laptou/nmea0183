@@ -1,7 +1,7 @@
+use crate::Source;
 use crate::coords::{Course, Latitude, Longitude, MagneticCourse, Speed};
 use crate::datetime::{Date, DateTime, Time};
 use crate::modes::{Mode, Status};
-use crate::Source;
 
 /// recommended minimum sentence for any gnss source
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]

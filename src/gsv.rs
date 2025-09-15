@@ -1,6 +1,6 @@
+use crate::Source;
 use crate::common;
 use crate::satellite::Satellite;
-use crate::Source;
 const MAX_SATELLITES_PER_MESSAGE: usize = 4;
 /// Satellites in views including the number of SVs in view, the PRN numbers, elevations, azimuths, and SNR values.
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]

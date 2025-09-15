@@ -49,7 +49,7 @@ impl PMTKSPF {
 
 /// status of gps jamming
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
-#[derive(Debug, PartialEq, Clone,Copy)]
+#[derive(Debug, PartialEq, Clone, Copy)]
 pub enum JammingStatus {
     /// No Jamming
     Healthy,

@@ -1,7 +1,7 @@
+use crate::Source;
 use crate::coords::{Latitude, Longitude};
 use crate::datetime::Time;
 use crate::modes::{Mode, Status};
-use crate::Source;
 
 /// geographic latitude ang longitude sentence with time of fix and receiver state
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]

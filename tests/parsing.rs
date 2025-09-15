@@ -1,21 +1,21 @@
 use core::convert::TryFrom;
+use nmea0183::FixType;
+use nmea0183::GGA;
+use nmea0183::GLL;
+use nmea0183::GPSQuality;
+#[cfg(feature = "mtk")]
+use nmea0183::JammingStatus;
+use nmea0183::Mode;
+#[cfg(feature = "mtk")]
+use nmea0183::PMTKSPF;
+use nmea0183::RMC;
+use nmea0183::VTG;
 use nmea0183::coords;
 use nmea0183::coords::Hemisphere;
 use nmea0183::coords::Latitude;
 use nmea0183::coords::Longitude;
 use nmea0183::datetime;
 use nmea0183::satellite;
-use nmea0183::FixType;
-use nmea0183::GPSQuality;
-#[cfg(feature = "mtk")]
-use nmea0183::JammingStatus;
-use nmea0183::Mode;
-use nmea0183::GGA;
-use nmea0183::GLL;
-#[cfg(feature = "mtk")]
-use nmea0183::PMTKSPF;
-use nmea0183::RMC;
-use nmea0183::VTG;
 use nmea0183::{ParseResult, Parser, Source};
 
 #[test]

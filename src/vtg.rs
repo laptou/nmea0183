@@ -1,6 +1,6 @@
+use crate::Source;
 use crate::coords::{Course, MagneticCourse, Speed};
 use crate::modes::Mode;
-use crate::Source;
 
 /// the actual course and speed relative to the ground
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]

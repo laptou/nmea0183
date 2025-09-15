@@ -96,8 +96,8 @@ pub(crate) mod mtk;
 pub(crate) mod rmc;
 pub(crate) mod vtg;
 
-pub use gga::GPSQuality;
 pub use gga::GGA;
+pub use gga::GPSQuality;
 pub use gll::GLL;
 pub use gsa::FixType;
 pub use gsa::GSA;
