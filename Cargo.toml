@@ -2,7 +2,7 @@
 name = "nmea0183"
 version = "0.5.1"
 authors = ["Nikita Staroverov <nsforth@gmail.com>"]
-edition = "2018"
+edition = "2021"
 description = "NMEA 0183 parser targetting mostly embedded devices but not limited to."
 homepage = "https://github.com/nsforth/nmea0183"
 repository = "https://github.com/nsforth/nmea0183"
